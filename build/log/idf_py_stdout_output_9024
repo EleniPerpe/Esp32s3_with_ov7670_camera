@@ -1,0 +1,666 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5\tools/idf_monitor.py -p COM7 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\eperperidou\Documents\Esp32s3-with-ov7670-camera\examples\camera_example\build\camera_example.elf C:\Users\eperperidou\Documents\Esp32s3-with-ov7670-camera\examples\camera_example\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5\tools\idf.py' '-p' 'COM7'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+Octal Flash Mode Enabled
+For OPI Flash, Use Default Flash Boot Mode
+mode:SLOW_RD, clock div:1
+load:0x3fce2820,len:0x1710
+load:0x403c8700,len:0xec0
+load:0x403cb700,len:0x31d4
+entry 0x403c894c
+[0;32mI (33) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (33) boot: compile time Nov 18 2025 16:53:29[0m
+[0;32mI (33) boot: Multicore bootloader[0m
+[0;32mI (34) boot: chip revision: v0.2[0m
+[0;32mI (37) boot: efuse block revision: v1.3[0m
+[0;32mI (40) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : SLOW READ[0m
+[0;32mI (49) boot.esp32s3: SPI Flash Size : 4MB[0m
+[0;32mI (52) boot: Enabling RNG early entropy source...[0m
+[0;32mI (57) boot: Partition Table:[0m
+[0;32mI (59) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (66) boot:  0 nvs              WiFi data        01 02 00011000 00006000[0m
+[0;32mI (72) boot:  1 phy_init         RF data          01 01 00017000 00001000[0m
+[0;32mI (79) boot:  2 factory          factory app      00 00 00020000 00100000[0m
+[0;32mI (85) boot: End of partition table[0m
+[0;32mI (89) esp_image: segment 0: paddr=00020020 vaddr=3c0a0020 size=1ec18h (125976) map[0m
+[0;32mI (126) esp_image: segment 1: paddr=0003ec40 vaddr=3fc9d600 size=013d8h (  5080) load[0m
+[0;32mI (127) esp_image: segment 2: paddr=00040020 vaddr=42000020 size=94e24h (609828) map[0m
+[0;32mI (272) esp_image: segment 3: paddr=000d4e4c vaddr=3fc9e9d8 size=040b0h ( 16560) load[0m
+[0;32mI (277) esp_image: segment 4: paddr=000d8f04 vaddr=40374000 size=1956ch (103788) load[0m
+[0;32mI (306) esp_image: segment 5: paddr=000f2478 vaddr=600fe000 size=00020h (    32) load[0m
+[0;32mI (316) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (316) boot: Disabling RNG early entropy source...[0m
+[0;32mI (327) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (327) octal_psram: dev id       : 0x03 (generation 4)[0m
+[0;32mI (327) octal_psram: density      : 0x05 (128 Mbit)[0m
+[0;32mI (329) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (333) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (338) octal_psram: VCC          : 0x00 (1.8V)[0m
+[0;32mI (342) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (347) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (352) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (356) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (361) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (366) MSPI Timing: PSRAM timing tuning index: 6[0m
+[0;32mI (370) esp_psram: Found 16MB PSRAM device[0m
+[0;32mI (374) esp_psram: Speed: 80MHz[0m
+[0;32mI (377) cpu_start: Multicore app[0m
+[0;32mI (1232) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1240) cpu_start: Pro cpu start user code[0m
+[0;32mI (1240) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (1241) app_init: Application information:[0m
+[0;32mI (1241) app_init: Project name:     camera_example[0m
+[0;32mI (1245) app_init: App version:      v2.1.4-1-g80448d4-dirty[0m
+[0;32mI (1251) app_init: Compile time:     Nov 20 2025 10:07:50[0m
+[0;32mI (1256) app_init: ELF file SHA256:  a271f3a2f...[0m
+[0;32mI (1260) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (1265) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1269) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (1273) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (1277) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1283) heap_init: At 3FCA87C8 len 00040F48 (259 KiB): RAM[0m
+[0;32mI (1288) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (1293) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1299) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (1304) esp_psram: Adding pool of 16384K of PSRAM memory to heap allocator[0m
+[0;33mW (1311) spi_flash: Octal flash chip is using but qio mode is selected, will automatically switch to Octal mode[0m
+[0;32mI (1321) spi_flash: detected chip: mxic (opi)[0m
+[0;32mI (1325) spi_flash: flash io: opi_str[0m
+[0;33mW (1328) spi_flash: Detected size(32768k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (1340) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (1350) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1357) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1363) main_task: Started on CPU0[0m
+[0;32mI (1366) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1374) main_task: Calling app_main()[0m
+[0;32mI (1389) pp: pp rom version: e7ae62f[0m
+[0;32mI (1389) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (1390) wifi:wifi driver task: 3fcb54f4, prio:23, stack:6656, core=0[0m
+[0;32mI (1398) wifi:wifi firmware version: f3dbad7[0m
+[0;32mI (1399) wifi:wifi certification version: v7.0[0m
+[0;32mI (1400) wifi:config NVS flash: enabled[0m
+[0;32mI (1403) wifi:config nano formatting: disabled[0m
+[0;32mI (1407) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1412) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1417) wifi:Init management short buffer num: 32[0m
+[0;32mI (1421) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1425) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (1429) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1433) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1437) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1442) wifi_init: rx ba win: 6[0m
+[0;32mI (1444) wifi_init: accept mbox: 6[0m
+[0;32mI (1447) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1450) wifi_init: udp mbox: 6[0m
+[0;32mI (1453) wifi_init: tcp mbox: 6[0m
+[0;32mI (1456) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1459) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1463) wifi_init: tcp mss: 1440[0m
+[0;32mI (1466) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1469) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1473) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (1478) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (1513) wifi:mode : sta (90:e5:b1:cd:38:1c)[0m
+[0;32mI (1514) wifi:enable tsf[0m
+[0;32mI (1515) CAMERA_WEB_SERVER: Waiting for Wi-Fi connection...[0m
+[0;32mI (1519) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1522) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1548) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1554) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1579) wifi:connected with AnyGuest WiFi, aid = 2, channel 1, BW20, bssid = 60:22:32:58:68:4d[0m
+[0;32mI (1579) wifi:security: WPA2-PSK, phy: bgn, rssi: -72[0m
+[0;32mI (1583) wifi:pm start, type: 0[0m
+
+[0;32mI (1584) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1592) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (1601) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3139) wifi:<ba-add>idx:0 (ifx:0, 60:22:32:58:68:4d), tid:0, ssn:0, winSize:64[0m
+[0;32mI (4153) CAMERA_WEB_SERVER: Got IP: 10.35.0.14[0m
+[0;32mI (4153) esp_netif_handlers: sta ip: 10.35.0.14, mask: 255.255.255.0, gw: 10.35.0.1[0m
+[0;32mI (4153) CAMERA_WEB_SERVER: Wi-Fi connected successfully.[0m
+[0;32mI (4159) s3 ll_cam: DMA Channel=1[0m
+[0;32mI (4161) cam_hal: cam init ok[0m
+[0;32mI (4181) sccb: pin_sda 8 pin_scl 9[0m
+[0;32mI (4181) sccb: sccb_i2c_port=1[0m
+[0;32mI (4213) camera: Camera PID=0x76 VER=0x73 MIDL=0x7f MIDH=0xa2[0m
+[0;32mI (4214) camera: Detected OV7670 camera[0m
+[0;32mI (4223) camera: Detected camera at address=0x21[0m
+[0;32mI (4281) cam_hal: PSRAM DMA mode disabled[0m
+[0;32mI (4281) s3 ll_cam: node_size: 3840, nodes_per_line: 1, lines_per_node: 6[0m
+[0;32mI (4291) s3 ll_cam: dma_half_buffer_min:  3840, dma_half_buffer: 15360, lines_per_half_buffer: 24, dma_buffer_size: 30720[0m
+[0;32mI (4311) cam_hal: buffer_size: 30720, half_buffer_size: 15360, node_buffer_size: 3840, node_cnt: 8, total_cnt: 10[0m
+[0;32mI (4331) cam_hal: Allocating 153600 Byte frame buffer in PSRAM[0m
+[0;32mI (4332) cam_hal: cam config ok[0m
+[0;32mI (4422) CAMERA_WEB_SERVER: Camera Initialized successfully.[0m
+[0;32mI (4422) CAMERA_WEB_SERVER: Starting web server on port: '80'[0m
+[0;32mI (4432) CAMERA_WEB_SERVER: Free DRAM: 207427 bytes, Free PSRAM: 16620488 bytes[0m
+[0;33mW (85588) httpd_txrx: httpd_sock_err: error in send : 11[0m
+[0;33mW (85588) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (93735) httpd_txrx: httpd_sock_err: error in send : 104[0m
+[0;33mW (93736) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (93852) httpd_txrx: httpd_sock_err: error in send : 104[0m
+[0;33mW (93852) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (93961) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (93962) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (94081) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (94081) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (94201) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (94201) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (94321) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (94321) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (94441) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (94441) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (94561) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (94561) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (94681) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (94682) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (94801) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (94801) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (94921) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (94921) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (95041) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (95041) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (95161) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (95161) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (95280) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (95281) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (95400) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (95401) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (95520) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (95521) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (95641) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (95641) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (95760) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (95761) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (95880) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (95881) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (96000) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (96001) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (96120) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (96121) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (96240) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (96240) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (96360) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (96360) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (96480) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (96481) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (96600) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (96600) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (96720) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (96720) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (96840) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (96840) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (96960) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (96960) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (97080) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (97080) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (97200) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (97200) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (97320) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (97320) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (97440) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (97440) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (97560) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (97560) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (97680) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (97680) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (97800) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (97800) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (97919) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (97920) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (98040) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (98040) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (98159) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (98160) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (98279) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (98280) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (98399) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (98400) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (98520) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (98520) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (98639) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (98640) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (98759) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (98759) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (98879) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (98879) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (98999) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (98999) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (99119) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (99119) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (99239) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (99239) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (99359) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (99359) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (99479) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (99479) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (99599) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (99599) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (99719) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (99719) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (99839) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (99839) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (99959) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (99959) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (100079) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (100079) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (100199) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (100199) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (100318) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (100319) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (100438) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (100439) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (100559) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (100559) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (100678) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (100679) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (100798) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (100799) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (100918) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (100919) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (101038) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (101039) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (101158) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (101159) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (101278) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (101278) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (101398) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (101399) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (101519) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (101519) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (101638) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (101639) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (101758) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (101758) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (101878) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (101878) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (101998) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (101998) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (102118) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (102118) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (102238) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (102238) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (102358) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (102358) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (102478) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (102478) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (102598) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (102598) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (102718) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (102718) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (102838) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (102838) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (102957) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (102958) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (103077) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (103078) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (103197) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (103198) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (103318) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (103318) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (103438) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (103438) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (103558) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (103558) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (103678) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (103678) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (103798) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (103798) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (103919) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (103919) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (104037) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (104038) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (104158) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (104158) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (104277) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (104278) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (104397) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (104397) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (104517) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (104517) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (104637) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (104638) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (104757) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (104758) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (104877) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (104877) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (104997) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (104997) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (105117) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (105117) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (105237) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (105238) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (105358) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (105358) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (105477) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (105478) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (105597) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (105598) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (105717) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (105718) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (105837) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (105837) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (105957) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (105957) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (106077) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (106077) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (106197) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (106197) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (106317) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (106317) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (106437) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (106437) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (106557) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (106557) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (106677) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (106677) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (106797) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (106797) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (106917) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (106917) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (107037) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (107037) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (107157) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (107157) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (107277) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (107277) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (107396) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (107397) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (107516) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (107517) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (107636) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (107636) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (107756) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (107756) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (107876) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (107876) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (107996) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (107996) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (108116) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (108116) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (108236) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (108236) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (108356) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (108356) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (108476) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (108476) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (108596) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (108596) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (108716) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (108716) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (108836) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (108836) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (108956) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (108956) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (109075) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (109076) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (109195) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (109196) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (109315) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (109316) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (109435) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (109436) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (109555) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (109556) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (109675) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (109676) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (109795) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (109795) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (109915) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (109915) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (110035) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (110036) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (110155) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (110156) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (110275) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (110275) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (110395) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (110395) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (110515) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (110515) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (110635) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (110635) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (110755) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (110755) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (110875) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (110875) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (110995) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (110995) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (111115) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (111115) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (111235) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (111235) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (111354) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (111355) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (111475) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (111475) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (111594) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (111595) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (111715) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (111715) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (111835) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (111835) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (111954) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (111955) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+W (112074) httpd_txrx: httpd_sock_err: error in send : 128
+[0;33mW (112075) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (112194) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (112194) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (112314) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (112314) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (112434) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (112434) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (112554) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (112554) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (112674) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (112674) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (112794) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (112794) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (112914) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (112914) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (113034) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (113034) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (113154) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (113154) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (113274) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (113274) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (113394) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (113394) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (113514) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (113514) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (113634) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (113634) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (113754) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (113754) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (113873) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (113874) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (113994) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (113994) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (114113) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (114114) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (114233) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (114234) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (114354) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (114354) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (114473) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (114474) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (114593) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (114594) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (114713) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (114713) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (114833) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (114833) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (114953) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (114953) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (115073) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (115074) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (115193) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (115193) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (115313) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (115313) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (115433) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (115433) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (115553) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (115553) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (115673) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (115674) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (115793) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (115793) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (115913) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (115914) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (116033) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (116033) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (116153) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (116153) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (116273) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (116273) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (116392) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (116393) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (116513) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (116513) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (116632) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (116633) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (116753) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (116753) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (116873) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (116873) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (116992) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (116992) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (117112) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (117113) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (117232) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (117232) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (117353) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (117353) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (117473) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (117473) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (117592) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (117593) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (117712) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (117713) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (117832) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (117832) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (117952) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (117953) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (118072) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (118073) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (118192) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (118192) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (118312) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (118312) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (118432) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (118432) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (118552) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (118552) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (118672) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (118672) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (118792) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (118792) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (118912) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (118912) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (119031) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (119032) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (119151) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (119152) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (119271) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (119272) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (119392) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (119392) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (119511) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (119512) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (119631) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (119632) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (119751) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (119752) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (119871) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (119871) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (119991) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (119992) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (120111) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (120111) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (120231) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (120231) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (120351) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (120352) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (120471) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (120471) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (120592) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (120592) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (120711) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (120711) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (120831) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (120831) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (120951) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (120951) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (121071) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (121071) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (121191) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (121191) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (121311) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (121311) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (121430) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (121431) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (121551) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (121551) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (121671) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (121671) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (121790) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (121791) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (121910) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (121911) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (122030) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (122031) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (122150) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (122150) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (122270) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (122270) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (122390) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (122391) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (122510) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (122510) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (122630) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (122631) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (122750) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (122750) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (122870) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (122870) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (122990) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (122990) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (123110) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (123110) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (123230) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (123230) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (123350) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (123350) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (123470) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (123470) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (123590) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (123590) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (123710) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (123710) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (123830) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (123830) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (123950) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (123950) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (124070) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (124070) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (124189) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (124190) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (124309) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (124310) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (124429) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (124430) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (124550) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (124550) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (124669) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (124670) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (124789) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (124790) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (124909) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (124909) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m
+[0;33mW (125029) httpd_txrx: httpd_sock_err: error in send : 128[0m
+[0;33mW (125029) CAMERA_WEB_SERVER: Chunk send failed, continuing: 45062[0m

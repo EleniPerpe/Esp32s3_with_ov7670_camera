@@ -1,0 +1,135 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5\tools/idf_monitor.py -p COM7 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\eperperidou\Documents\Esp32s3-with-ov7670-camera\examples\camera_example\build\camera_example.elf C:\Users\eperperidou\Documents\Esp32s3-with-ov7670-camera\examples\camera_example\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5\tools\idf.py' '-p' 'COM7'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+Octal Flash Mode Enabled
+For OPI Flash, Use Default Flash Boot Mode
+mode:SLOW_RD, clock div:1
+load:0x3fce2820,len:0x1710
+load:0x403c8700,len:0xec0
+load:0x403cb700,len:0x31d4
+entry 0x403c894c
+[0;32mI (33) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (33) boot: compile time Nov 18 2025 16:53:29[0m
+[0;32mI (33) boot: Multicore bootloader[0m
+[0;32mI (34) boot: chip revision: v0.2[0m
+[0;32mI (37) boot: efuse block revision: v1.3[0m
+[0;32mI (40) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : SLOW READ[0m
+[0;32mI (49) boot.esp32s3: SPI Flash Size : 4MB[0m
+[0;32mI (52) boot: Enabling RNG early entropy source...[0m
+[0;32mI (57) boot: Partition Table:[0m
+[0;32mI (59) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (66) boot:  0 nvs              WiFi data        01 02 00011000 00006000[0m
+[0;32mI (72) boot:  1 phy_init         RF data          01 01 00017000 00001000[0m
+[0;32mI (79) boot:  2 factory          factory app      00 00 00020000 00100000[0m
+[0;32mI (85) boot: End of partition table[0m
+[0;32mI (89) esp_image: segment 0: paddr=00020020 vaddr=3c0a0020 size=1da5ch (121436) map[0m
+[0;32mI (124) esp_image: segment 1: paddr=0003da84 vaddr=3fc9d400 size=02594h (  9620) load[0m
+[0;32mI (127) esp_image: segment 2: paddr=00040020 vaddr=42000020 size=93464h (603236) map[0m
+[0;32mI (270) esp_image: segment 3: paddr=000d348c vaddr=3fc9f994 size=02ef4h ( 12020) load[0m
+[0;32mI (273) esp_image: segment 4: paddr=000d6388 vaddr=40374000 size=19390h (103312) load[0m
+[0;32mI (302) esp_image: segment 5: paddr=000ef720 vaddr=600fe000 size=00020h (    32) load[0m
+[0;32mI (312) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (312) boot: Disabling RNG early entropy source...[0m
+[0;32mI (323) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (323) octal_psram: dev id       : 0x03 (generation 4)[0m
+[0;32mI (323) octal_psram: density      : 0x05 (128 Mbit)[0m
+[0;32mI (325) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (329) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (334) octal_psram: VCC          : 0x00 (1.8V)[0m
+[0;32mI (338) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (343) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (348) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (352) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (358) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (362) MSPI Timing: PSRAM timing tuning index: 6[0m
+[0;32mI (366) esp_psram: Found 16MB PSRAM device[0m
+[0;32mI (370) esp_psram: Speed: 80MHz[0m
+[0;32mI (373) cpu_start: Multicore app[0m
+[0;32mI (1228) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1237) cpu_start: Pro cpu start user code[0m
+[0;32mI (1237) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (1237) app_init: Application information:[0m
+[0;32mI (1237) app_init: Project name:     camera_example[0m
+[0;32mI (1242) app_init: App version:      v2.1.4-1-g80448d4-dirty[0m
+[0;32mI (1247) app_init: Compile time:     Nov 18 2025 17:05:27[0m
+[0;32mI (1252) app_init: ELF file SHA256:  eb7273fd1...[0m
+[0;32mI (1256) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (1261) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1265) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (1269) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (1273) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1279) heap_init: At 3FCA6670 len 000430A0 (268 KiB): RAM[0m
+[0;32mI (1284) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (1289) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1295) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (1300) esp_psram: Adding pool of 16384K of PSRAM memory to heap allocator[0m
+[0;33mW (1307) spi_flash: Octal flash chip is using but qio mode is selected, will automatically switch to Octal mode[0m
+[0;32mI (1317) spi_flash: detected chip: mxic (opi)[0m
+[0;32mI (1321) spi_flash: flash io: opi_str[0m
+[0;33mW (1324) spi_flash: Detected size(32768k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (1336) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (1346) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1353) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1360) main_task: Started on CPU0[0m
+[0;32mI (1363) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1371) main_task: Calling app_main()[0m
+[0;32mI (1385) pp: pp rom version: e7ae62f[0m
+[0;32mI (1386) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (1387) wifi:wifi driver task: 3fcb339c, prio:23, stack:6656, core=0[0m
+[0;32mI (1395) wifi:wifi firmware version: f3dbad7[0m
+[0;32mI (1395) wifi:wifi certification version: v7.0[0m
+[0;32mI (1396) wifi:config NVS flash: enabled[0m
+[0;32mI (1400) wifi:config nano formatting: disabled[0m
+[0;32mI (1404) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1409) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1413) wifi:Init management short buffer num: 32[0m
+[0;32mI (1418) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1422) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (1426) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1430) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1434) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1438) wifi_init: rx ba win: 6[0m
+[0;32mI (1441) wifi_init: accept mbox: 6[0m
+[0;32mI (1444) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1447) wifi_init: udp mbox: 6[0m
+[0;32mI (1450) wifi_init: tcp mbox: 6[0m
+[0;32mI (1453) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1456) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1460) wifi_init: tcp mss: 1440[0m
+[0;32mI (1463) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1466) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1471) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (1508) wifi:mode : sta (90:e5:b1:cd:38:1c)[0m
+[0;32mI (1508) wifi:enable tsf[0m
+[0;32mI (1509) CAMERA_WEB_SERVER: Waiting for Wi-Fi connection...[0m
+[0;32mI (1514) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1516) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1545) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1553) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1572) wifi:connected with AnyGuest WiFi, aid = 1, channel 1, BW20, bssid = 60:22:32:58:6e:d9[0m
+[0;32mI (1573) wifi:security: WPA2-PSK, phy: bgn, rssi: -67[0m
+[0;32mI (1576) wifi:pm start, type: 1[0m
+
+[0;32mI (1578) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1586) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (1639) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2120) wifi:<ba-add>idx:0 (ifx:0, 60:22:32:58:6e:d9), tid:0, ssn:1, winSize:64[0m
+[0;32mI (3129) esp_netif_handlers: sta ip: 10.35.0.14, mask: 255.255.255.0, gw: 10.35.0.1[0m
+[0;32mI (11510) s3 ll_cam: DMA Channel=1[0m
+[0;32mI (11510) cam_hal: cam init ok[0m
+[0;32mI (11510) sccb: pin_sda 8 pin_scl 9[0m
+[0;32mI (11510) sccb: sccb_i2c_port=1[0m
+[0;32mI (11523) camera: Camera PID=0x76 VER=0x73 MIDL=0x7f MIDH=0xa2[0m
+[0;32mI (11524) camera: Detected OV7670 camera[0m
+[0;32mI (11526) camera: Detected camera at address=0x21[0m
+[0;32mI (11584) cam_hal: PSRAM DMA mode disabled[0m
+[0;32mI (11584) s3 ll_cam: node_size: 3840, nodes_per_line: 1, lines_per_node: 6[0m
+[0;32mI (11594) s3 ll_cam: dma_half_buffer_min:  3840, dma_half_buffer: 15360, lines_per_half_buffer: 24, dma_buffer_size: 30720[0m
+[0;32mI (11614) cam_hal: buffer_size: 30720, half_buffer_size: 15360, node_buffer_size: 3840, node_cnt: 8, total_cnt: 10[0m
+[0;32mI (11634) cam_hal: Allocating 153600 Byte frame buffer in PSRAM[0m
+[0;32mI (11654) cam_hal: cam config ok[0m
+[0;32mI (11725) CAMERA_WEB_SERVER: Starting web server on port: '80'[0m
+[0;32mI (11727) main_task: Returned from app_main()[0m

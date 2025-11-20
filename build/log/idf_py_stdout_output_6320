@@ -1,0 +1,22 @@
+Command: ninja all
+[1/9] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/take_picture.c.obj
+C:/Users/eperperidou/Documents/Esp32s3-with-ov7670-camera/examples/camera_example/main/take_picture.c: In function 'start_webserver':
+C:/Users/eperperidou/Documents/Esp32s3-with-ov7670-camera/examples/camera_example/main/take_picture.c:559:17: warning: unused variable 'root_uri' [-Wunused-variable]
+  559 |     httpd_uri_t root_uri = {
+      |                 ^~~~~~~~
+[2/9] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\eperperidou\Documents\Esp32s3-with-ov7670-camera\examples\camera_example\build\bootloader\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.5/components/partition_table/check_sizes.py --offset 0x10000 bootloader 0x0 C:/Users/eperperidou/Documents/Esp32s3-with-ov7670-camera/examples/camera_example/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5800 bytes. 0xa800 bytes (66%) free.
+[3/9] Linking C static library esp-idf\main\libmain.a
+[4/9] No install step for 'bootloader'
+[5/9] Completed 'bootloader'
+[6/9] Generating esp-idf/esp_system/ld/sections.ld
+[7/9] Linking CXX executable camera_example.elf
+[8/9] Generating binary image from built executable
+esptool.py v4.9.1
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated C:/Users/eperperidou/Documents/Esp32s3-with-ov7670-camera/examples/camera_example/build/camera_example.bin
+[9/9] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\eperperidou\Documents\Esp32s3-with-ov7670-camera\examples\camera_example\build\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.5/components/partition_table/check_sizes.py --offset 0x10000 partition --type app C:/Users/eperperidou/Documents/Esp32s3-with-ov7670-camera/examples/camera_example/build/partition_table/partition-table.bin C:/Users/eperperidou/Documents/Esp32s3-with-ov7670-camera/examples/camera_example/build/camera_example.bin"
+camera_example.bin binary size 0xd2320 bytes. Smallest app partition is 0x100000 bytes. 0x2dce0 bytes (18%) free.

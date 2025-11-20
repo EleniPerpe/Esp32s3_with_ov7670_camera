@@ -1,0 +1,2 @@
+source C:/Users/eperperidou/Documents/Esp32s3-with-ov7670-camera/examples/camera_example/build/bootloader/gdbinit/symbols
+source C:/Users/eperperidou/Documents/Esp32s3-with-ov7670-camera/examples/camera_example/build/bootloader/gdbinit/connect
